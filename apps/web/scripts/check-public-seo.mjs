@@ -22,7 +22,7 @@ const [home, download, robots, sitemap] = await Promise.all([
 ]);
 
 const title = html => html.match(/<title>([^<]+)<\/title>/)?.[1];
-const canonicals = html => [...html.matchAll(/<link rel="canonical" href="([^"]+)"/g)].map(([, href]) => href);
+const canonicals = html => [...html.matchAll(/<link rel="canonical" href="([^"]+)"/g)].map(([, href]) => new URL(href).href);
 assert.match(title(home), /Stackfold.*Map your codebase/);
 assert.match(title(download), /Download Stackfold for macOS/);
 assert.deepEqual(canonicals(home), [production + '/']);
