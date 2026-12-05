@@ -1,9 +1,11 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import './globals.css';
+import { STACKFOLD_SITE_URL } from '@/config/site';
 import { AuthProvider } from '@/components/cloud/AuthProvider';
 
 export const metadata: Metadata = {
+  metadataBase: new URL(STACKFOLD_SITE_URL),
   title: 'Stackfold — Map your codebase and understand change impact',
   description: 'Map your JavaScript and TypeScript codebase, trace dependencies, and see what a code change could affect.',
   icons: {

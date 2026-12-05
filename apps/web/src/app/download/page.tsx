@@ -507,6 +507,32 @@ export default function DownloadPage() {
         </section>
 
         {/* Open Source / Community CTA */}
+        <section aria-labelledby="stackfold-faq-title" className="space-y-5">
+          <h2 id="stackfold-faq-title" className="text-2xl sm:text-3xl font-bold text-[#f6f7f2]">
+            Frequently asked questions
+          </h2>
+          <dl className="grid gap-4 md:grid-cols-3">
+            <div className="rounded-xl border border-[#2a2d24] bg-[#0d0f0c] p-5">
+              <dt className="font-semibold">What does Stackfold do?</dt>
+              <dd className="mt-2 text-sm leading-relaxed text-[#a5aa9b]">
+                Stackfold maps JavaScript and TypeScript codebases. It shows how routes, schemas, and packages connect and helps you see what a proposed change could affect.
+              </dd>
+            </div>
+            <div className="rounded-xl border border-[#2a2d24] bg-[#0d0f0c] p-5">
+              <dt className="font-semibold">Which Macs can install the current alpha?</dt>
+              <dd className="mt-2 text-sm leading-relaxed text-[#a5aa9b]">
+                The downloadable alpha is for {currentRelease.platformLabel}. If you do not have a supported Mac, you can still try the browser demo.
+              </dd>
+            </div>
+            <div className="rounded-xl border border-[#2a2d24] bg-[#0d0f0c] p-5">
+              <dt className="font-semibold">Can I try Stackfold without installing it?</dt>
+              <dd className="mt-2 text-sm leading-relaxed text-[#a5aa9b]">
+                Yes. Open the <Link href="/" className="text-[#f6c945] underline underline-offset-2">Web Studio</Link> to explore bundled example projects in your browser.
+              </dd>
+            </div>
+          </dl>
+        </section>
+
         <section className="text-center p-10 rounded-2xl bg-gradient-to-b from-[#141611] to-[#0d0f0c] border border-[#2a2d24] space-y-4">
           <div className="flex justify-center">
             <Image

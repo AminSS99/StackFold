@@ -6,6 +6,8 @@ const hasClerk = !!process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY;
 const isPublicRoute = createRouteMatcher([
   '/',
   '/download',
+  '/robots.txt',
+  '/sitemap.xml',
   '/security-lab(.*)',
   '/sign-in(.*)',
   '/sign-up(.*)',
